@@ -55,13 +55,12 @@ body {
 
 h1, h2, h3, p, figure, dl, dd, blockquote, ul, ol { margin: 0; }
 
-/* Lange ord brytes heller enn å gå utenfor skjermen.
-   Overskrifter deles aldri med bindestrek. */
+/* Ord deles aldri med bindestrek. Bare ord som er lengre enn hele
+   linjen brytes, så de ikke går utenfor skjermen. */
 h1, h2, h3, p, li, dt, dd, blockquote, figcaption {
   overflow-wrap: break-word;
+  hyphens: manual;
 }
-p, li, dt, dd, blockquote, figcaption { hyphens: auto; }
-h1, h2, h3 { hyphens: manual; }
 
 img {
   max-width: 100%;
@@ -451,7 +450,6 @@ a:focus-visible {
 }
 .kontaktlenker a {
   max-width: 100%;
-  overflow-wrap: anywhere;
 }
 
 /* ---------- Neste prosjekt ---------- */
@@ -539,3 +537,6 @@ a:focus-visible {
   .fakta, .sitat { padding: 24px; }
   .kort { padding: 20px 22px; }
 }
+
+/* Ord med bindestrek som ikke skal deles over to linjer, som «e-post» */
+.helord { white-space: nowrap; }
