@@ -55,10 +55,13 @@ body {
 
 h1, h2, h3, p, figure, dl, dd, blockquote, ul, ol { margin: 0; }
 
+/* Lange ord brytes heller enn å gå utenfor skjermen.
+   Overskrifter deles aldri med bindestrek. */
 h1, h2, h3, p, li, dt, dd, blockquote, figcaption {
   overflow-wrap: break-word;
-  hyphens: auto;
 }
+p, li, dt, dd, blockquote, figcaption { hyphens: auto; }
+h1, h2, h3 { hyphens: manual; }
 
 img {
   max-width: 100%;
